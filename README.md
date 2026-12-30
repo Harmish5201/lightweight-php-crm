@@ -12,8 +12,6 @@ The team needed a fast way to work through hundreds of outreach leads without pa
 
 ![CRM Dashboard](docs/screenshots/01-dashboard.png)
 
-*Drop a sanitized screenshot at `docs/screenshots/01-dashboard.png` before publishing.*
-
 ## Features
 
 - **Contact workspace (`index.php`)**: Search, multi-filter sidebar (status, favorites, blacklist, last direction, NLP qualification, lead source), inline editing, and per-contact interaction logs.
